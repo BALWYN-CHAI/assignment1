@@ -24,7 +24,7 @@ def main():
 
     # 步骤4：保存清洗后的数据，index=False 不保存行索引（作业要求）
     df_clean.to_csv(output, index=False)
-
+    print(f"Cleaned data shape: {df_clean.shape}")
 # 脚本独立运行入口（PyCharm/终端运行必备，否则会报错）
 if __name__ == '__main__':
     main()
